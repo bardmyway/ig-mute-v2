@@ -1,0 +1,8 @@
+node_modules/
+.env
+store_data.json
+*.log
+.ig-browser-data/
+mute_data.txt
+list-stderr.txt
+CLAUDE.md
